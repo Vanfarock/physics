@@ -1,0 +1,1 @@
+Here we have a collection of notes of my physics learning journey 🗿
