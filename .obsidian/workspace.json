@@ -13,28 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Physics.md",
+                "file": "Physics/Intro/2. System of Units (SI).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Physics"
-            }
-          }
-        ]
-      },
-      {
-        "id": "e2dd20a07c491d23",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "341cbca8ac588a64",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "2. System of Units (SI)"
             }
           }
         ]
@@ -115,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Physics.md",
+                "file": "Physics/Intro/2. System of Units (SI).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -134,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Physics.md",
+                "file": "Physics/Intro/2. System of Units (SI).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -177,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Physics.md",
+                "file": "Physics/Intro/2. System of Units (SI).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -207,6 +191,11 @@
   },
   "active": "2ae34708ea077e7c",
   "lastOpenFiles": [
-    "Physics.md"
+    "Physics/Intro/3. Approximation.md",
+    "Physics/Intro/1. Scientific Notation.md",
+    "Physics/Intro/2. System of Units (SI).md",
+    "Physics/Intro",
+    "Hello!.md",
+    "Physics"
   ]
 }
