@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Coding/Example Coding.md",
+                "file": "Physics/Intro/1. Scientific Notation.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Example Coding"
+              "title": "1. Scientific Notation"
             }
           }
         ]
@@ -192,13 +192,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2ae34708ea077e7c",
+  "active": "c0af098d6abccad2",
   "lastOpenFiles": [
-    "Physics/Intro/2. System of Units (SI).md",
+    "Physics/Intro/1. Scientific Notation.md",
     "Coding/Example Coding.md",
+    "Physics/Intro/2. System of Units (SI).md",
     "Coding",
     "Physics/Intro/3. Approximation.md",
-    "Physics/Intro/1. Scientific Notation.md",
     "Physics/Intro",
     "Hello!.md",
     "Physics"
