@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Physics/2. Classical Mechanics/Exercises/Sources.md",
+                "file": "Physics/2. Classical Mechanics/Exercises/2. Chapter 2.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Sources"
+              "title": "2. Chapter 2"
             }
           }
         ]
@@ -194,10 +194,11 @@
   },
   "active": "2ae34708ea077e7c",
   "lastOpenFiles": [
+    "Physics/2. Classical Mechanics/Exercises/1. Sources.md",
+    "Physics/2. Classical Mechanics/Exercises/2. Chapter 2.md",
     "Physics/2. Classical Mechanics/2. Cinematics/3. Circular motion.md",
     "Physics/2. Classical Mechanics/2. Cinematics/1. Unidimensional Linear Motion.md",
     "Physics/1. Intro/1. Scientific Notation.md",
-    "Physics/2. Classical Mechanics/Exercises/Sources.md",
     "Physics/2. Classical Mechanics/Exercises",
     "Physics/2. Classical Mechanics/2. Cinematics/2. Bidimensional Linear Motion.md",
     "Physics/2. Classical Mechanics/1. Intro/1. What it is.md",

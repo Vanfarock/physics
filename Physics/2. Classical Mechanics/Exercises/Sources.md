@@ -1,1 +1,0 @@
-These exercises come from the book "Curso de Fisica Basica" from H. Moysés Nussenzveig Vol.1 Chapters 2 and 3
