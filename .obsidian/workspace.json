@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Physics/Intro/1. Scientific Notation.md",
+                "file": "Physics/1. Intro/1. Scientific Notation.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -102,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Physics/Intro/2. System of Units (SI).md",
+                "file": "Physics/1. Intro/2. System of Units (SI).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -121,7 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Physics/Intro/2. System of Units (SI).md",
+                "file": "Physics/1. Intro/2. System of Units (SI).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -164,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Physics/Intro/2. System of Units (SI).md",
+                "file": "Physics/1. Intro/2. System of Units (SI).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -194,12 +194,13 @@
   },
   "active": "c0af098d6abccad2",
   "lastOpenFiles": [
-    "Physics/Intro/1. Scientific Notation.md",
+    "Physics/2. Classical Mechanics",
+    "Physics/1. Intro/1. Scientific Notation.md",
     "Coding/Example Coding.md",
-    "Physics/Intro/2. System of Units (SI).md",
+    "Physics/1. Intro/2. System of Units (SI).md",
     "Coding",
-    "Physics/Intro/3. Approximation.md",
-    "Physics/Intro",
+    "Physics/1. Intro/3. Approximation.md",
+    "Physics/1. Intro",
     "Hello!.md",
     "Physics"
   ]
