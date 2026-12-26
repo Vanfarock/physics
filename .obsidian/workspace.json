@@ -13,15 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Physics/1. Intro/1. Scientific Notation.md",
-                "mode": "preview",
+                "file": "Physics/2. Classical Mechanics/Exercises/Sources.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1. Scientific Notation"
+              "title": "Sources"
             }
           }
         ]
@@ -192,16 +192,26 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c0af098d6abccad2",
+  "active": "2ae34708ea077e7c",
   "lastOpenFiles": [
-    "Physics/2. Classical Mechanics",
+    "Physics/2. Classical Mechanics/2. Cinematics/3. Circular motion.md",
+    "Physics/2. Classical Mechanics/2. Cinematics/1. Unidimensional Linear Motion.md",
     "Physics/1. Intro/1. Scientific Notation.md",
+    "Physics/2. Classical Mechanics/Exercises/Sources.md",
+    "Physics/2. Classical Mechanics/Exercises",
+    "Physics/2. Classical Mechanics/2. Cinematics/2. Bidimensional Linear Motion.md",
+    "Physics/2. Classical Mechanics/1. Intro/1. What it is.md",
+    "Physics/2. Classical Mechanics/Untitled.md",
+    "Physics/2. Classical Mechanics/1. Intro.md",
+    "Physics/2. Classical Mechanics/1. Intro",
+    "Physics/2. Classical Mechanics/2. Cinematics",
+    "Hello!.md",
+    "Physics/2. Classical Mechanics",
     "Coding/Example Coding.md",
     "Physics/1. Intro/2. System of Units (SI).md",
     "Coding",
     "Physics/1. Intro/3. Approximation.md",
     "Physics/1. Intro",
-    "Hello!.md",
     "Physics"
   ]
 }
