@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Physics/2. Classical Mechanics/1. Intro/1. What it is.md",
+                "file": "Physics/2. Classical Mechanics/Exercises/3. Chapter 3.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1. What it is"
+              "title": "3. Chapter 3"
             }
           }
         ]
@@ -194,13 +194,14 @@
   },
   "active": "2ae34708ea077e7c",
   "lastOpenFiles": [
+    "Physics/2. Classical Mechanics/Exercises/2. Chapter 2.md",
+    "Physics/2. Classical Mechanics/Exercises/3. Chapter 3.md",
+    "Physics/2. Classical Mechanics/1. Intro/1. What it is.md",
     "Physics/1. Intro/3. Approximation.md",
     "Physics/1. Intro/2. System of Units (SI).md",
     "Physics/1. Intro/1. Scientific Notation.md",
     "Hello!.md",
     "Physics/2. Classical Mechanics/2. Kinematics/1. What it is.md",
-    "Physics/2. Classical Mechanics/1. Intro/1. What it is.md",
-    "Physics/2. Classical Mechanics/Exercises/2. Chapter 2.md",
     "Physics/2. Classical Mechanics/Exercises/1. Sources.md",
     "Physics/2. Classical Mechanics/2. Kinematics/4. Unifor Circular Motion.md",
     "Physics/2. Classical Mechanics/2. Kinematics/3. Bidimensional Uniform Linear Motion.md",
