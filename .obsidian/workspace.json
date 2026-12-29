@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "70e6990c19333759",
+        "id": "8cbc839d977d6ce6",
         "type": "tabs",
         "children": [
           {
-            "id": "2ae34708ea077e7c",
+            "id": "2335178734f5b468",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -102,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Physics/1. Intro/2. System of Units (SI).md",
+                "file": "Physics/Intro/2. System of Units (SI).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -121,7 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Physics/1. Intro/2. System of Units (SI).md",
+                "file": "Physics/Intro/2. System of Units (SI).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -164,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Physics/1. Intro/2. System of Units (SI).md",
+                "file": "Physics/Intro/2. System of Units (SI).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -192,30 +192,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2ae34708ea077e7c",
+  "active": "2335178734f5b468",
   "lastOpenFiles": [
-    "Physics/2. Classical Mechanics/Exercises/2. Chapter 2.md",
-    "Physics/2. Classical Mechanics/Exercises/3. Chapter 3.md",
-    "Physics/2. Classical Mechanics/1. Intro/1. What it is.md",
-    "Physics/1. Intro/3. Approximation.md",
-    "Physics/1. Intro/2. System of Units (SI).md",
-    "Physics/1. Intro/1. Scientific Notation.md",
     "Hello!.md",
-    "Physics/2. Classical Mechanics/2. Kinematics/1. What it is.md",
-    "Physics/2. Classical Mechanics/Exercises/1. Sources.md",
-    "Physics/2. Classical Mechanics/2. Kinematics/4. Unifor Circular Motion.md",
-    "Physics/2. Classical Mechanics/2. Kinematics/3. Bidimensional Uniform Linear Motion.md",
-    "Physics/2. Classical Mechanics/2. Kinematics/2. Unidimensional Uniform Linear Motion.md",
-    "Pasted image 20261227020748.png",
-    "Physics/2. Classical Mechanics/Exercises",
-    "Physics/2. Classical Mechanics/Untitled.md",
-    "Physics/2. Classical Mechanics/1. Intro.md",
-    "Physics/2. Classical Mechanics/1. Intro",
-    "Physics/2. Classical Mechanics/2. Kinematics",
-    "Physics/2. Classical Mechanics",
-    "Coding/Example Coding.md",
-    "Coding",
-    "Physics/1. Intro",
+    "Physics/Intro/2. System of Units (SI).md",
+    "Physics/Intro/3. Approximation.md",
+    "Physics/Intro/1. Scientific Notation.md",
+    "Physics/Intro",
     "Physics"
   ]
 }
